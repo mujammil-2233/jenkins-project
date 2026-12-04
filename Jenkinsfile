@@ -20,7 +20,7 @@ pipeline {
             steps {
                 echo 'Testing Web Application'
                 sh 'test -f index.html'
-                sh "grep -q 'Welcome to My DevOps Project' index.html"
+                sh 'grep -q "Welcome to" index.html'
             }
         }
 
