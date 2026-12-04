@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevOps Automation Project</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #111c32;
+            border-bottom: 1px solid #26354e;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #172554, #0f172a);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 13px 28px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        /* Sections */
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        /* Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        /* Technology */
+        .tech {
+            text-align: center;
+            background: #111c32;
+        }
+
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .tech-item {
+            padding: 15px 25px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        /* Status */
+        .status {
+            text-align: center;
+        }
+
+        .status-box {
+            background: #1e293b;
+            display: inline-block;
+            padding: 30px 60px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .status-box h2 {
+            color: #4ade80;
+            margin-bottom: 10px;
+        }
+
+        .status-box p {
+            color: #cbd5e1;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111c32;
+            color: #94a3b8;
+            border-top: 1px solid #26354e;
+        }
+
+        /* Mobile Responsive */
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .status-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">DevOpsHub</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#status">Status</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero" id="home">
+        <h1>Welcome to <span>DevOpsHub</span></h1>
+
+        <p>
+            Building, Testing and Deploying Applications
+            Automatically using Jenkins, GitHub and Docker.
+            Experience the power of CI/CD Automation.
+        </p>
+
+        <a href="#features" class="btn">Explore Project</a>
+    </div>
+
+    <!-- Features -->
+    <section id="features">
+        <h2 class="section-title">Project Features</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>01. Continuous Integration</h3>
+                <p>
+                    Automatically build and test application
+                    whenever new code is pushed to GitHub.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>02. Automated Deployment</h3>
+                <p>
+                    Jenkins automates the deployment process
+                    and reduces manual work.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>03. Version Control</h3>
+                <p>
+                    GitHub helps developers manage source code
+                    and track project changes.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>04. Containerization</h3>
+                <p>
+                    Docker packages applications and
+                    dependencies into portable containers.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="tech" id="technology">
+
+        <h2 class="section-title">Technology Stack</h2>
+
+        <div class="tech-list">
+            <div class="tech-item">Linux</div>
+            <div class="tech-item">Git</div>
+            <div class="tech-item">GitHub</div>
+            <div class="tech-item">Jenkins</div>
+            <div class="tech-item">Docker</div>
+            <div class="tech-item">AWS</div>
+            <div class="tech-item">HTML</div>
+            <div class="tech-item">CI/CD</div>
+        </div>
+
+    </section>
+
+    <!-- Deployment Status -->
+    <section class="status" id="status">
+
+        <h2 class="section-title">Deployment Status</h2>
+
+        <div class="status-box">
+            <h2>● Project Ready</h2>
+            <p>DevOps Mini Project Website</p>
+            <p>Automated using Jenkins and GitHub</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 DevOpsHub | Built with HTML, CSS and DevOps</p>
+        <p>Learning Today, Automating Tomorrow 🚀</p>
+    </footer>
+
+</body>
+</html>
